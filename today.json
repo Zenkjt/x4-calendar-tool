@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "calendar": {
-    "day": 8,
+    "day": 9,
     "month": 12,
-    "weekday": 2,
-    "weekday_text": "THỨ BA",
-    "lunar_day": 30,
-    "lunar_month": 10
+    "weekday": 3,
+    "weekday_text": "THỨ TƯ",
+    "lunar_day": 1,
+    "lunar_month": 11
   },
   "owner": {
     "name": "Máy đọc sách này",
