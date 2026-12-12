@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "calendar": {
-    "day": 11,
+    "day": 12,
     "month": 12,
-    "weekday": 5,
-    "weekday_text": "THỨ SÁU",
-    "lunar_day": 3,
+    "weekday": 6,
+    "weekday_text": "THỨ BẢY",
+    "lunar_day": 4,
     "lunar_month": 11
   },
   "owner": {
