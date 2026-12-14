@@ -1,0 +1,94 @@
+name: Update Home display settings
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: 'Weather city name, e.g. Hà Nội (blank keeps current)'
+        required: false
+        type: string
+      latitude:
+        description: 'Latitude (blank keeps current)'
+        required: false
+        type: string
+      longitude:
+        description: 'Longitude (blank keeps current)'
+        required: false
+        type: string
+      target_date:
+        description: 'Countdown target date, YYYY-MM-DD (blank keeps current)'
+        required: false
+        type: string
+      countdown_label:
+        description: 'Text shown below the countdown, e.g. đến Tết Âm lịch'
+        required: false
+        type: string
+      timezone:
+        description: 'IANA timezone (blank keeps current)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Update settings.json
+        env:
+          CITY: ${{ inputs.city }}
+          LATITUDE: ${{ inputs.latitude }}
+          LONGITUDE: ${{ inputs.longitude }}
+          TARGET_DATE: ${{ inputs.target_date }}
+          COUNTDOWN_LABEL: ${{ inputs.countdown_label }}
+          TIMEZONE: ${{ inputs.timezone }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          path = Path('config/settings.json')
+          current = json.loads(path.read_text(encoding='utf-8'))
+
+          def set_if_present(key, env_key):
+              value = os.environ.get(env_key, '').strip()
+              if value:
+                  current[key] = float(value) if key in ('latitude', 'longitude') else value
+
+          set_if_present('city', 'CITY')
+          set_if_present('latitude', 'LATITUDE')
+          set_if_present('longitude', 'LONGITUDE')
+          set_if_present('timezone', 'TIMEZONE')
+
+          countdown = current.setdefault('countdown', {})
+          target = os.environ.get('TARGET_DATE', '').strip()
+          label = os.environ.get('COUNTDOWN_LABEL', '').strip()
+          if target:
+              countdown['target_date'] = target
+          if label:
+              countdown['label'] = label
+
+          path.write_text(
+              json.dumps(current, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8'
+          )
+          PY
+
+      - name: Validate settings and regenerate today.json
+        run: |
+          pip install -r requirements.txt
+          python scripts/generate_calendar.py
+
+      - name: Commit settings and daily data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add config/settings.json today.json
+          git diff --cached --quiet || git commit -m 'Update Home display settings'
+          git push
