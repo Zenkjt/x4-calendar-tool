@@ -1,12 +1,34 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T06:48:54.420492+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
   "calendar": {
-    "day": 14,
+    "day": 15,
     "month": 12,
-    "weekday": 1,
-    "weekday_text": "THỨ HAI",
-    "lunar_day": 6,
+    "weekday": 2,
+    "weekday_text": "THỨ BA",
+    "lunar_day": 7,
     "lunar_month": 11
+  },
+  "weather": {
+    "valid": true,
+    "provider": "open-meteo",
+    "city": "Hà Nội",
+    "temperature_c": 17,
+    "feels_like_c": 18,
+    "minimum_c": 17,
+    "maximum_c": 19,
+    "humidity_percent": 87,
+    "weather_code": 51,
+    "icon": "drizzle",
+    "observed_at": "2026-12-15T06:45",
+    "updated_at": "2026-12-15T06:48:54.420492+07:00"
+  },
+  "countdown": {
+    "days": 52,
+    "target_date": "2027-02-05",
+    "label": "Tết ta",
+    "valid": true
   },
   "owner": {
     "name": "Máy đọc sách này",
