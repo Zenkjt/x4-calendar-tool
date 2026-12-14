@@ -1,0 +1,10 @@
+{
+  "city": "Hà Nội",
+  "latitude": 21.0285,
+  "longitude": 105.8542,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "countdown": {
+    "target_date": "2027-02-06",
+    "label": "đến Tết Âm lịch"
+  }
+}
