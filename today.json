@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T16:37:40.268282+07:00",
+  "updated_at": "2026-12-15T16:38:39.780930+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "calendar": {
     "day": 15,
@@ -22,12 +22,12 @@
     "weather_code": 51,
     "icon": "drizzle",
     "observed_at": "2026-12-15T16:30",
-    "updated_at": "2026-12-15T16:37:40.268282+07:00"
+    "updated_at": "2026-12-15T16:38:39.780930+07:00"
   },
   "countdown": {
     "days": 52,
     "target_date": "2027-02-05",
-    "label": "Tết ta",
+    "label": "đến Tết ta",
     "valid": true
   },
   "owner": {
