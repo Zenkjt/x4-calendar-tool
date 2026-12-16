@@ -3,7 +3,7 @@ name: Generate calendar
 on:
   workflow_dispatch:
   schedule:
-    - cron: '5 17 * * *'
+    - cron: '5 22,5 * * *'
 
 permissions:
   contents: write
