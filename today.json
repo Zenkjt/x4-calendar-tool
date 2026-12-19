@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19T17:39:57.014998+07:00",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T03:12:58.595323+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "calendar": {
-    "day": 19,
+    "day": 20,
     "month": 12,
-    "weekday": 6,
-    "weekday_text": "THỨ BẢY",
-    "lunar_day": 11,
+    "weekday": 7,
+    "weekday_text": "CHỦ NHẬT",
+    "lunar_day": 12,
     "lunar_month": 11
   },
   "weather": {
     "valid": true,
     "provider": "open-meteo",
     "city": "Hà Nội",
-    "temperature_c": 14,
-    "feels_like_c": 10,
+    "temperature_c": 12,
+    "feels_like_c": 8,
     "minimum_c": 11,
-    "maximum_c": 16,
-    "humidity_percent": 66,
+    "maximum_c": 17,
+    "humidity_percent": 51,
     "weather_code": 3,
     "icon": "overcast",
-    "observed_at": "2026-12-19T17:30",
-    "updated_at": "2026-12-19T17:39:57.014998+07:00"
+    "observed_at": "2026-12-20T03:00",
+    "updated_at": "2026-12-20T03:12:58.595323+07:00"
   },
   "countdown": {
-    "days": 48,
+    "days": 47,
     "target_date": "2027-02-05",
     "label": "đến Tết ta",
     "valid": true
