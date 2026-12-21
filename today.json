@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T03:32:51.753380+07:00",
+  "updated_at": "2026-12-21T19:52:23.485527+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "calendar": {
     "day": 21,
@@ -14,15 +14,15 @@
     "valid": true,
     "provider": "open-meteo",
     "city": "Hà Nội",
-    "temperature_c": 10,
-    "feels_like_c": 7,
+    "temperature_c": 14,
+    "feels_like_c": 12,
     "minimum_c": 9,
     "maximum_c": 16,
-    "humidity_percent": 55,
+    "humidity_percent": 68,
     "weather_code": 0,
     "icon": "clear",
-    "observed_at": "2026-12-21T03:30",
-    "updated_at": "2026-12-21T03:32:51.753380+07:00"
+    "observed_at": "2026-12-21T19:45",
+    "updated_at": "2026-12-21T19:52:23.485527+07:00"
   },
   "countdown": {
     "days": 46,
